@@ -1,6 +1,0 @@
-pwd
-ls -la
-cd public_html
-ls -la
-cd curso-tarot
-ls -la
